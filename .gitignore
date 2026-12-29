@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Local reference screenshots — kept on this machine for now, not published
+preview/
+
+# Environment files, logs and dependencies (never commit secrets)
+.env
+.env.*
+*.log
+node_modules/
